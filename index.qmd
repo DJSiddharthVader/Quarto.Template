@@ -1,22 +1,12 @@
 ---
-title: "BSR 1715 Final Project"
-subtitle: "Investiagtion of Medical History & Suicidal Behaviours in the Mt. Sinai Millions Cohort"
-date: November 30 2026
+title: "Project Title"
+subtitle: "Project Subtitle"
 authors: 
-    - "Lorzena Bartu"
     - "Siddharth Reed"
 ---
 
-- [Github](https://github.com/DJSiddharthVader/BSR.1715.Project)
-- [Final Slides](https://docs.google.com/presentation/d/1zPBpp3GLohahoVr9FF79WM1B-PJWRu848aX6LU-dQ3U/edit?slide=id.p#slide=id.p)
+- [Github]()
+- [Final Slides]()
 
-For this project we examine the Mt. Sinai Millions Cohort, investigating patients experiences with Suicidal Ideation and/or Actions.
-Here are the steps in our analysis for clean + investigating + interpreting the data:
-
-1. [Patient Demographics & Outcomes](notebooks/01_Patient.Outcomes.qmd)
-1. [Featurizing Medical History Per Patient](notebooks/02_Featurizing.Medical.History.qmd)
-1. [Linear Modelling](notebooks/03_Linear.Modelling.qmd)
-1. [Bootstrapping](notebooks/04_Bootstrapping.qmd)
-1. [Concluding Remakrs](notebooks/END_Conclusion.qmd)
-
-![Mt. Sinai Millions Recruitment Poster](assets/00_Mt.Sinai.Million.Poster.jpg){width=80%}
+<!-- photo example -->
+<!-- ![Mt. Sinai Millions Recruitment Poster](assets/00_Mt.Sinai.Million.Poster.jpg){width=80%} -->

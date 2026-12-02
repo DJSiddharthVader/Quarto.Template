@@ -1,5 +1,5 @@
 [project]
-name = "BSR.1715.Project"
+name = "Project Title"
 r_version = "4.5"
 
 # Optional: base URL for `rv add owner/repo` shorthand (defaults to https://github.com).
@@ -21,23 +21,4 @@ repositories = [
     # {name = "dplyr", repository = "CRAN"},
     # {name = "dplyr", git = "https://github.com/tidyverse/dplyr.git", tag = "v1.1.4"},
 dependencies = [
-    "here",
-    "glue",
-    "dplyr",
-    "data.table",
-    "tidyverse",
-    "ggplot2",
-    "forcats",
-    "magrittr",
-    "tictoc",
-    "furrr",
-    "GGally",
-    "quarto",
-    "lubridate",
-    "cowplot",
-    "ggh4x",
-    "tidymodels",
-    "variancePartition",
-    "ggbeeswarm",
-    "ggformula",
 ]

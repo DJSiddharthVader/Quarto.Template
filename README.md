@@ -1,6 +1,5 @@
-# BSR 1715 Final Project
+# Project Title
 
-Code + Figures + Explanations for our final project for the course BSR 1715: Modern Statistics for Modern Biolody at Mt. Sinai
 
 ## Reproducibility
 
@@ -21,4 +20,4 @@ curl -sSL https://raw.githubusercontent.com/A2-ai/rv/refs/heads/main/scripts/ins
 rv init
 rv sync  # should isntall packages listed in the toml file
 ```
-You can then render the whole website with `quarto render`
+You can then render the whole website with `quarto render` and publish with `quarto publish gh-pages`

@@ -1,7 +1,7 @@
 project:
   type: website
   execute-dir: project
-  output-dir: reports
+  output-dir: local_render
   resources:
     - "assets/"
   render:
@@ -14,14 +14,8 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: notebooks/01_Patient.Outcomes.qmd
-        text: Patient Demographics & Outcomes
-      - href: notebooks/02_Featurizing.Medical.History.qmd
-        text: Featurizing Patient Histories
-      - href: notebooks/03_Linear.Modelling.qmd
-        text: Linear Modelling of Patient Outcomes
-      - href: notebooks/04_Bootstrapping.qmd
-        text: Bootstrapping for Class Imbalance
+      - href: notebooks/END_Conclusion.qmd
+        text: Conclusions
 
 format:
   html:
